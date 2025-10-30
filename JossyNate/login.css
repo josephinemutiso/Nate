@@ -1,0 +1,120 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #e0f1e7;
+}
+.login-form{
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: #fff;
+    margin-top: 2rem;
+    h1{
+        font-size: 18px;
+        font-family: sans-serif;
+        margin-top: 1rem;
+    }
+    .details{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        .name{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            #fname{
+                font-size: 12px;
+            }
+            #lname{
+                font-size: 12px;
+            }
+            input{
+                padding: 10px;
+                border-radius: 5px;
+                outline: none;
+                border: 1px solid #000;
+            }
+        }
+        
+    }
+    
+        .email{
+            display: flex;
+            flex-direction: column;
+            /* margin-left: -13rem; */
+           gap: .5rem;
+            input{
+                outline: none;
+                padding: 10px;
+                border-radius: 5px;
+                border: 1px solid #000;
+            }
+             #email{
+                font-size: 12px;
+                width: 23rem;
+            }
+        }
+        .query{
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            margin-left: -1rem;
+            .general{
+                display: flex;
+                gap: 1rem;
+                input{
+                    border: 1px solid #000;
+                    outline: none;
+                    padding: 8px;
+                    border-radius: 5px;
+                }
+            }
+            #query{
+                font-size: 12px;
+            }
+        }
+        .message{
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            margin-left: 1rem;
+            #message{
+                font-size: 12px;
+            }
+            #text{
+                width: 25rem;
+                outline: none;
+                border-radius: 5px;
+                padding: 5px;
+            }
+        }
+        .check{
+            display: flex;
+            gap: 1rem;
+            margin-left: -6rem;
+            #spant{
+                font-size: 16px;
+            }
+        }
+        .btn{
+            display: flex;
+            margin-left: 1rem;
+            margin-bottom: 2rem;
+            button{
+                background-color: #0c7d69;
+                color: #fff;
+                width: 25rem;
+                border: none;
+                padding: 8px;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 12px;
+            }
+        }
+}

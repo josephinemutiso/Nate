@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color:pink;
+    color:black;
+}
+.Jossy{
+    margin-top: -4px;
+    font-size: 35px;
+    color: yellow;
+    margin-bottom: 5px;
+    margin-left: 10px;
+}
+.intro{
+    color: rgb(21, 21, 128);
+    font-size: 18px;
+    margin-bottom: 35px;
+    margin-left: 10px;
+}
+.links{
+    font-size: x-large;
+    justify-content: space-between;
+    cursor: pointer;
+    background-color: aliceblue;
+    color: black;
+    display: flex;
+    gap: 12px;
+    margin-left: 10px;
+    padding: 5px;
+    margin-right: 10px;
+    border-radius: 20px;
+
+}
+
+.links >li {
+    background-color: rgb(53, 52, 52);
+    list-style: none;
+    padding: 5px;
+    border-radius: 20px;
+    color: greenyellow;
+}
+.main-container{
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+}
+.main-container > .description {
+    background-color: blueviolet;
+    padding-top: 25px;
+    border-radius: 40px;
+    color: aliceblue;
+    font-size: large;
+}
+.main-container > .projects {
+    display: flex;
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 40px;
+    font-size: 18px;
+    margin-top: 18px;
+    gap: 8px;
+}
+.main-container > .projects > .project {
+    border: solid 2px rgb(29, 29, 212);
+    border-radius: 15px;
+    padding: 5px;
+    h2{
+        text-align: center;
+        text-decoration: underline;
+
+    }
+
+}
+.main-container > .socials {
+    background-color: rgb(75, 223, 75);
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 25px;
+    border-radius: 40px;
+    margin-top: 15px;
+
+}
+.main-container > .socials > a {
+    background-color: white;
+    padding: 18px;
+    text-decoration: none;
+    border-radius: 30px;
+    width: 75px;
+    align-items: center;
+    text-align: center;
+}
+.main-container > button {
+    width: 80px;
+    cursor: pointer;
+    margin-top: 18px;
+    border-radius: 20px;
+    border: none;
+    margin-bottom: 25px;
+    background-color: blueviolet;
+    color: white;
+    height: 30px;
+    margin-left: 10px;
+} 
+
+
+
+
+
+
+
