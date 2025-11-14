@@ -1,10 +1,18 @@
-* {
-  padding: 0;
+*{
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #1e202a;
+  color: #fff;
   margin: 0;
+  padding: 0;
 }
-.main {
+}
+
+
+.maincontainer {
   display: flex;
   flex-direction: column;
+  /* background-color: #da4444; */
   .top {
     display: flex;
     justify-content: space-between;
